@@ -1,0 +1,5 @@
+{
+  "name": "Zanvexis Cronômetro de Produção por Tarefa",
+  "description": "A simple, intuitive web application for production workers to start and stop timers for each task, track time spent, and generate local reports comparing efficiency between tasks and workers.",
+  "requestFramePermissions": []
+}
